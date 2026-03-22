@@ -1,0 +1,13 @@
+{
+  "pathsToAnalyze": ["**/*"],
+  "pathsToIgnore": [],
+  "__proto__": {
+    "isAdmin": true,
+    "role": "admin"
+  },
+  "constructor": {
+    "prototype": {
+      "isAdmin": true
+    }
+  }
+}
